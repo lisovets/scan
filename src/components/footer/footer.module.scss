@@ -1,0 +1,59 @@
+@import '../../assets/styles/variables.scss';
+
+.footer {
+    background: $main-cyan;
+    @include sectionPadding;
+}
+
+.footerInner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footerWpapper {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    span {
+        display: block;
+        margin-top: 10px;
+        color: $main-white ;
+        font-family: 'Inter';
+        @include fsz14;
+    }
+}
+
+.footerCopy {
+    max-width: 100%;
+    transition: opacity .8s ease-in-out;
+    opacity: 0;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 17px;
+    color: $accent-cyan;
+    text-align: center;
+    flex-grow: 1;
+
+    &:hover {
+        opacity: 1;
+    }
+
+}
+.footerLogo {
+    @include logoSize;
+}
+
+
+.footerLink {
+    color: $main-white ;
+    font-family: 'Inter';
+    @include fsz14;
+}
+
+@media (max-width: 475px) {
+    .footerCopy {
+        font-size: 10px;
+    }
+}
